@@ -1,0 +1,1211 @@
+# Copyright (C) 2026 Info y Más
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Info y Más Mailer 3.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/info-y-mas-mailer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24T11:56:36+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: info-y-mas-mailer\n"
+
+#. Plugin Name of the plugin
+#: iym-mailer.php
+msgid "Info y Más Mailer"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: iym-mailer.php
+msgid "https://infoymas.es/"
+msgstr ""
+
+#. Description of the plugin
+#: iym-mailer.php
+msgid "Sends WordPress emails through SMTP (IONOS, etc.) or the Gmail API with OAuth 2.0. Includes a test email with diagnostics, an email log, alerts, dashboard status, import from other SMTP plugins and MCP tools for AI."
+msgstr ""
+
+#. Author of the plugin
+#: iym-mailer.php
+msgid "Info y Más"
+msgstr ""
+
+#. Author URI of the plugin
+#: iym-mailer.php
+msgid "https://infoymas.es"
+msgstr ""
+
+#: includes/class-abilities.php:31
+msgid "Email (Info y Más Mailer)"
+msgstr ""
+
+#: includes/class-abilities.php:32
+msgid "WordPress email sending over SMTP or Gmail: status, tests, log, statistics and settings."
+msgstr ""
+
+#: includes/class-abilities.php:77
+msgid "Email sending status"
+msgstr ""
+
+#: includes/class-abilities.php:91
+msgid "Read email settings"
+msgstr ""
+
+#: includes/class-abilities.php:105
+msgid "Search the email log"
+msgstr ""
+
+#: includes/class-abilities.php:129
+msgid "View a logged email"
+msgstr ""
+
+#: includes/class-abilities.php:149
+msgid "Email statistics"
+msgstr ""
+
+#: includes/class-abilities.php:223
+#: includes/class-admin.php:706
+msgid "Entry not found."
+msgstr ""
+
+#: includes/class-admin.php:37
+#: includes/class-admin.php:269
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: names of other active SMTP plugins.
+#: includes/class-admin.php:91
+#, php-format
+msgid "%s is active. Two SMTP plugins at the same time can cause duplicate or failed emails: deactivate it once you have imported its settings (Tools tab)."
+msgstr ""
+
+#: includes/class-admin.php:101
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-admin.php:131
+msgid "Invalid response from Google (wrong or expired state). Please try again."
+msgstr ""
+
+#. translators: %s: error code returned by Google.
+#: includes/class-admin.php:136
+#, php-format
+msgid "Google refused the connection: %s"
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "Gmail connected."
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "Save the Google Client ID and Client Secret first."
+msgstr ""
+
+#: includes/class-admin.php:158
+msgid "Gmail disconnected."
+msgstr ""
+
+#: includes/class-admin.php:171
+msgid "Enter a valid recipient email."
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "Email: sent"
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "Email: failed (see the log)"
+msgstr ""
+
+#. translators: %s: error returned by the webhook.
+#: includes/class-admin.php:190
+msgid "Webhook: OK"
+msgstr ""
+
+#. translators: %s: error returned by the webhook.
+#: includes/class-admin.php:190
+#, php-format
+msgid "Webhook: error · %s"
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "Test alert."
+msgstr ""
+
+#. translators: 1: name of an SMTP plugin, 2: list of imported setting keys.
+#: includes/class-admin.php:289
+#, php-format
+msgid "Settings imported from %1$s: %2$s."
+msgstr ""
+
+#. translators: %s: name of an SMTP plugin.
+#: includes/class-admin.php:294
+#, php-format
+msgid "Send a test email and, if it works, deactivate %s."
+msgstr ""
+
+#: includes/class-admin.php:218
+msgid "Log cleared."
+msgstr ""
+
+#: includes/class-admin.php:229
+msgid "No email selected."
+msgstr ""
+
+#. translators: %d: number of deleted log entries.
+#: includes/class-admin.php:235
+#, php-format
+msgid "%d entry deleted."
+msgid_plural "%d entries deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:270
+msgid "Test email"
+msgstr ""
+
+#: includes/class-admin.php:271
+#: includes/class-admin.php:474
+msgid "Log"
+msgstr ""
+
+#: includes/class-admin.php:272
+msgid "Tools"
+msgstr ""
+
+#: includes/class-admin.php:316
+msgid "(defined in wp-config.php)"
+msgstr ""
+
+#: includes/class-admin.php:323
+msgid "•••••••• (saved; leave empty to keep it)"
+msgstr ""
+
+#: includes/class-admin.php:368
+#: includes/class-admin.php:601
+msgid "Sent"
+msgstr ""
+
+#: includes/class-admin.php:368
+#: includes/class-admin.php:602
+msgid "Failed"
+msgstr ""
+
+#: includes/class-admin.php:370
+msgid "Backup"
+msgstr ""
+
+#. translators: %d: number of retries.
+#: includes/class-admin.php:374
+#, php-format
+msgid "%d retry"
+msgid_plural "%d retries"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: time of the next retry.
+#: includes/class-admin.php:378
+#, php-format
+msgid "Retry: %s"
+msgstr ""
+
+#: includes/class-admin.php:391
+msgid "Sending method"
+msgstr ""
+
+#: includes/class-admin.php:397
+msgid "Standard SMTP (IONOS, OVH, etc.)"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:564
+msgid "Gmail (simple: app password)"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:565
+msgid "Gmail / Google Workspace (advanced: API with OAuth 2.0)"
+msgstr ""
+
+#: includes/class-admin.php:399
+msgid "WordPress default (not recommended)"
+msgstr ""
+
+#: includes/class-admin.php:411
+msgid "Send with"
+msgstr ""
+
+#: includes/class-admin.php:414
+msgid "From email"
+msgstr ""
+
+#: includes/class-admin.php:414
+msgid "Must be a mailbox your provider allows you to send from."
+msgstr ""
+
+#: includes/class-admin.php:415
+msgid "From name"
+msgstr ""
+
+#: includes/class-admin.php:416
+msgid "Force sender"
+msgstr ""
+
+#: includes/class-admin.php:416
+msgid "Always use this sender (recommended: avoids rejections for senders outside your domain)"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:593
+msgid "Turn on 2-Step Verification on your Google account."
+msgstr ""
+
+#. translators: %s: link to the Google app passwords page.
+#: includes/class-iym-mailer-admin.php:598
+#, php-format
+msgid "Create an app password at %s."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:609
+msgid "Enter your full Gmail address as Username and as From email, and the 16-character code as Password. Fill in the password: if you leave it empty, the one saved for your previous provider is kept."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:610
+msgid "Save the changes and send a test from the \"Test email\" tab."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:613
+msgid "Google Workspace administrators may block app passwords. An app password gives broader access to your account than the send-only OAuth permission; you can revoke it at any time in your Google account."
+msgstr ""
+
+#: includes/class-admin.php:424
+msgid "SMTP server"
+msgstr ""
+
+#: includes/class-admin.php:424
+msgid "IONOS Spain: <code>smtp.ionos.es</code> (port 587 with TLS, or 465 with SSL)."
+msgstr ""
+
+#: includes/class-admin.php:425
+msgid "Port"
+msgstr ""
+
+#: includes/class-admin.php:427
+msgid "Encryption"
+msgstr ""
+
+#: includes/class-admin.php:431
+msgid "TLS (STARTTLS, port 587)"
+msgstr ""
+
+#: includes/class-admin.php:432
+msgid "SSL (port 465)"
+msgstr ""
+
+#: includes/class-admin.php:433
+msgid "None (not recommended)"
+msgstr ""
+
+#: includes/class-admin.php:437
+msgid "Authentication"
+msgstr ""
+
+#: includes/class-admin.php:437
+msgid "The server requires a username and password"
+msgstr ""
+
+#: includes/class-admin.php:438
+msgid "Username"
+msgstr ""
+
+#: includes/class-admin.php:438
+msgid "With IONOS this is the full email address."
+msgstr ""
+
+#: includes/class-admin.php:439
+msgid "Password"
+msgstr ""
+
+#: includes/class-admin.php:439
+msgid "Stored encrypted. You can also define it in <code>wp-config.php</code>: <code>define( 'IYM_MAILER_SMTP_PASS', '…' );</code>"
+msgstr ""
+
+#: includes/class-admin.php:445
+msgid "Gmail (OAuth 2.0)"
+msgstr ""
+
+#: includes/class-admin.php:449
+msgid "Redirect URI"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:644
+msgid "Create a project"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:644
+msgid "In Google Cloud Console."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:645
+msgid "Enable the Gmail API"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:645
+msgid "Check that the right project is selected."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:646
+msgid "Configure the consent screen"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:646
+msgid "Choose \"Internal\" for your own Google Workspace organization; otherwise choose \"External\" and then publish the app \"In production\" (in \"Testing\" the token expires after 7 days). With \"External\" and an unverified app, Google may show a warning when you connect."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:647
+msgid "Create an OAuth client"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:647
+msgid "Choose the \"Web application\" type and add the Redirect URI shown below, copied exactly, to \"Authorized redirect URIs\"."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:648
+msgid "Download the JSON file of the client as soon as you create it (the secret may not be shown again) and import it below. You can also paste the Client ID and Client Secret by hand."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:649
+msgid "Save changes, then click \"Connect with Google\"."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:665
+msgid "Copied."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:665
+msgid "Automatic copy is not available: the text is selected, copy it with Ctrl+C (Cmd+C on Mac)."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:665
+msgid "Copy"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:669
+msgid "JSON file"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:670
+msgid "Import the OAuth client JSON file"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:672
+msgid "This is not a valid OAuth client JSON file. Nothing was changed."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:673
+msgid "This is a \"Desktop app\" client: a \"Web application\" client is required. Nothing was changed."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:674
+msgid "Client ID filled in."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:675
+msgid "Client Secret filled in."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:676
+msgid "The Client ID is locked (defined in wp-config.php): it was not changed."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:677
+msgid "The Client Secret is locked (defined in wp-config.php): it was not changed."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:679
+msgid "Warning: the file does not include the Redirect URI of this site. Add it to \"Authorized redirect URIs\" of the client in Google."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:681
+msgid "The file is read in your browser and is not uploaded. It contains the client secret: afterwards, delete it or keep it in a safe place."
+msgstr ""
+
+#: includes/class-admin.php:453
+msgid "Client ID"
+msgstr ""
+
+#: includes/class-admin.php:454
+msgid "Client Secret"
+msgstr ""
+
+#: includes/class-admin.php:458
+msgid "Connected"
+msgstr ""
+
+#. translators: %s: Google account email.
+#: includes/class-admin.php:460
+#, php-format
+msgid "as %s"
+msgstr ""
+
+#: includes/class-admin.php:461
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-admin.php:463
+msgid "Not connected"
+msgstr ""
+
+#: includes/class-admin.php:464
+msgid "Connect with Google"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:695
+msgid "Before connecting, click \"Save changes\" at the bottom of the page: importing or pasting the Client ID and Client Secret does not save them."
+msgstr ""
+
+#: includes/class-admin.php:466
+#: includes/class-admin.php:644
+#: includes/class-admin.php:719
+msgid "Status"
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:696
+msgid "Requested permission: <code>gmail.send</code> (send only; it cannot read your mail)."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:700
+msgid "Gmail replaces the sender with the connected account unless the configured email is a verified alias of that account."
+msgstr ""
+
+#: includes/class-admin.php:477
+msgid "Log emails"
+msgstr ""
+
+#: includes/class-admin.php:477
+msgid "Save every email in the log"
+msgstr ""
+
+#: includes/class-admin.php:478
+#: includes/class-admin.php:774
+msgid "Content"
+msgstr ""
+
+#: includes/class-admin.php:478
+msgid "Save the email body"
+msgstr ""
+
+#: includes/class-admin.php:478
+msgid "Lets you see the content of each email in the log. Keep in mind it may contain personal data or access links (e.g. password resets)."
+msgstr ""
+
+#: includes/class-admin.php:479
+msgid "Keep for (days)"
+msgstr ""
+
+#: includes/class-admin.php:485
+#: includes/class-admin.php:804
+msgid "Alerts"
+msgstr ""
+
+#: includes/class-admin.php:488
+msgid "Email alert"
+msgstr ""
+
+#: includes/class-admin.php:488
+msgid "Send an email when an email fails"
+msgstr ""
+
+#: includes/class-admin.php:488
+msgid "If the connection itself is failing, this alert may not get out either."
+msgstr ""
+
+#: includes/class-admin.php:489
+msgid "Send alerts to"
+msgstr ""
+
+#: includes/class-admin.php:489
+msgid "Several emails separated by commas. Empty = administrator email."
+msgstr ""
+
+#. translators: %d: minutes.
+#: includes/class-admin.php:497
+#, php-format
+msgid "Alerts of the same type are grouped: at most one every %d minutes."
+msgstr ""
+
+#: includes/class-admin.php:504
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin.php:518
+msgid "Normal configuration (main + backup)"
+msgstr ""
+
+#: includes/class-admin.php:518
+msgid "Normal configuration (main)"
+msgstr ""
+
+#: includes/class-admin.php:520
+msgid "SMTP only"
+msgstr ""
+
+#: includes/class-admin.php:523
+msgid "Gmail only"
+msgstr ""
+
+#: includes/class-admin.php:526
+msgid "Send a test email"
+msgstr ""
+
+#: includes/class-admin.php:532
+msgid "Send to"
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid "Connection"
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid "Test each connection on its own to make sure all of them work."
+msgstr ""
+
+#: includes/class-admin.php:541
+msgid "Send test"
+msgstr ""
+
+#: includes/class-admin.php:549
+msgid "Result"
+msgstr ""
+
+#. translators: 1: recipient, 2: connection used, 3: test mode.
+#: includes/class-admin.php:556
+#, php-format
+msgid "Email sent to %1$s via %2$s (%3$s). Check the inbox and the spam folder."
+msgstr ""
+
+#: includes/class-admin.php:564
+msgid "Error:"
+msgstr ""
+
+#: includes/class-admin.php:564
+msgid "Unknown failure."
+msgstr ""
+
+#: includes/class-admin.php:569
+msgid "error"
+msgstr ""
+
+#: includes/class-admin.php:574
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/class-admin.php:577
+msgid "Common IONOS errors: \"Could not authenticate\" = wrong username or password; \"Could not connect\" = port blocked by the host (try 465/SSL or use Gmail, which works over HTTPS); \"Sender address rejected\" = the sender is not a mailbox of the account."
+msgstr ""
+
+#: includes/class-admin.php:593
+msgid "The log is disabled in Settings."
+msgstr ""
+
+#: includes/class-admin.php:600
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-admin.php:604
+msgid "Recipient, subject…"
+msgstr ""
+
+#: includes/class-admin.php:605
+msgctxt "date range start"
+msgid "From"
+msgstr ""
+
+#: includes/class-admin.php:606
+msgctxt "date range end"
+msgid "To"
+msgstr ""
+
+#: includes/class-admin.php:607
+msgid "Filter"
+msgstr ""
+
+#: includes/class-admin.php:609
+msgid "Clear filters"
+msgstr ""
+
+#. translators: %s: number of emails.
+#: includes/class-admin.php:620
+#, php-format
+msgid "%s email."
+msgid_plural "%s emails."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:631
+msgid "Delete from log"
+msgstr ""
+
+#: includes/class-admin.php:637
+msgid "Apply"
+msgstr ""
+
+#: includes/class-admin.php:637
+msgid "Apply to the selected emails?"
+msgstr ""
+
+#: includes/class-admin.php:643
+#: includes/class-admin.php:720
+msgid "Date"
+msgstr ""
+
+#: includes/class-admin.php:645
+msgid "Recipient"
+msgstr ""
+
+#: includes/class-admin.php:646
+msgid "Subject"
+msgstr ""
+
+#: includes/class-admin.php:647
+#: includes/class-admin.php:726
+msgid "Source"
+msgstr ""
+
+#: includes/class-admin.php:648
+#: includes/class-admin.php:727
+msgid "Method"
+msgstr ""
+
+#: includes/class-admin.php:649
+#: includes/class-admin.php:734
+msgid "Error"
+msgstr ""
+
+#: includes/class-admin.php:654
+msgid "No emails to show."
+msgstr ""
+
+#: includes/class-admin.php:663
+#: includes/class-admin.php:712
+msgid "(no subject)"
+msgstr ""
+
+#. translators: %d: original log entry ID.
+#: includes/class-admin.php:667
+#, php-format
+msgid "(resend of #%d)"
+msgstr ""
+
+#: includes/class-admin.php:694
+msgid "Clear the whole log (and the saved attachments)?"
+msgstr ""
+
+#: includes/class-admin.php:697
+msgid "Clear log"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "← Back to the log"
+msgstr ""
+
+#. translators: %s: date and time of the last attempt.
+#: includes/class-admin.php:716
+#, php-format
+msgid "(last attempt %s)"
+msgstr ""
+
+#: includes/class-admin.php:721
+msgid "From"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "To"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "Reply-To"
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "Format"
+msgstr ""
+
+#: includes/class-admin.php:731
+msgid "Resend of"
+msgstr ""
+
+#: includes/class-admin.php:745
+msgid "Attempts"
+msgstr ""
+
+#: includes/class-admin.php:758
+msgid "Attachments"
+msgstr ""
+
+#: includes/class-admin.php:764
+msgid "copy saved"
+msgstr ""
+
+#: includes/class-admin.php:771
+msgid "Headers"
+msgstr ""
+
+#: includes/class-admin.php:776
+msgid "The content of this email was not saved."
+msgstr ""
+
+#: includes/class-iym-mailer-admin.php:1036
+msgid "Remote images and other external content are blocked in this preview."
+msgstr ""
+
+#: includes/class-admin.php:1049
+msgid "Import from another SMTP plugin"
+msgstr ""
+
+#. translators: %s: name of an SMTP plugin.
+#: includes/class-admin.php:1054
+#, php-format
+msgid "%s settings were found. The method, sender, SMTP details (including the password, if it can be decrypted) and the Gmail client will be imported. The current values of those fields will be overwritten."
+msgstr ""
+
+#. translators: %s: name of an SMTP plugin.
+#: includes/class-admin.php:1057
+#, php-format
+msgid "%s settings were found. The method, sender and SMTP details (including the password, if it can be decrypted) will be imported. The current values of those fields will be overwritten."
+msgstr ""
+
+#: includes/class-admin.php:1060
+msgid "Import and overwrite the current settings?"
+msgstr ""
+
+#. translators: %s: name of an SMTP plugin.
+#: includes/class-admin.php:1063
+#, php-format
+msgid "Import from %s"
+msgstr ""
+
+#: includes/class-admin.php:1067
+msgid "No settings from a supported SMTP plugin were found on this site."
+msgstr ""
+
+#. translators: %s: names of the supported SMTP plugins.
+#: includes/class-admin.php:1069
+#, php-format
+msgid "Supported plugins: %s."
+msgstr ""
+
+#: includes/class-admin.php:804
+msgid "Send a test alert through the active channels."
+msgstr ""
+
+#: includes/class-admin.php:807
+msgid "Test alerts"
+msgstr ""
+
+#: includes/class-admin.php:813
+msgid "AI tools (MCP)"
+msgstr ""
+
+#: includes/class-admin.php:815
+msgid "Not available"
+msgstr ""
+
+#: includes/class-admin.php:815
+msgid "Requires WordPress 6.9 or later (Abilities API)."
+msgstr ""
+
+#: includes/class-admin.php:818
+msgid "Abilities API active"
+msgstr ""
+
+#: includes/class-admin.php:819
+msgid "MCP Adapter active"
+msgstr ""
+
+#: includes/class-admin.php:819
+msgid "MCP Adapter not found"
+msgstr ""
+
+#. translators: %s: link to the MCP Adapter plugin.
+#: includes/class-admin.php:826
+#, php-format
+msgid "Install the %s plugin to use these tools from Claude, n8n or other MCP clients."
+msgstr ""
+
+#: includes/class-admin.php:831
+msgid "Published tools (they require an administrator user, e.g. with an application password):"
+msgstr ""
+
+#: includes/class-admin.php:833
+msgid "the free version includes the read-only ones; Pro adds sending, resending and settings."
+msgstr ""
+
+#: includes/class-admin.php:845
+msgid "wp-config.php constants"
+msgstr ""
+
+#: includes/class-admin.php:846
+msgid "Any setting can be set with an <code>IYM_MAILER_&lt;KEY&gt;</code> constant, which takes priority and locks the field. Example for IONOS:"
+msgstr ""
+
+#: includes/class-admin.php:866
+msgid "For sites where no email can be lost:"
+msgstr ""
+
+#: includes/class-admin.php:868
+msgid "<strong>Backup connection</strong>: if SMTP fails, the email goes out through Gmail (or the other way round)."
+msgstr ""
+
+#: includes/class-admin.php:869
+msgid "<strong>Automatic retries</strong> of failed emails."
+msgstr ""
+
+#: includes/class-admin.php:870
+msgid "Resend from the log, attachment copies and CSV export."
+msgstr ""
+
+#: includes/class-admin.php:871
+msgid "<strong>Webhook</strong> alerts (n8n…), weekly summary and a statistics tab with charts."
+msgstr ""
+
+#: includes/class-admin.php:872
+msgid "Email history import from WP Mail SMTP Pro, FluentSMTP and Post SMTP, and MCP tools for sending and settings."
+msgstr ""
+
+#: includes/class-admin.php:874
+msgid "Learn more"
+msgstr ""
+
+#: includes/class-alerts.php:86
+msgid "An email failed to send"
+msgstr ""
+
+#: includes/class-alerts.php:87
+msgid "The backup connection was used"
+msgstr ""
+
+#: includes/class-alerts.php:88
+msgid "Test alert"
+msgstr ""
+
+#. translators: 1: alert title, 2: site name, 3: site URL.
+#: includes/class-alerts.php:94
+#, php-format
+msgid "%1$s on %2$s (%3$s)"
+msgstr ""
+
+#. translators: %s: recipients.
+#: includes/class-alerts.php:97
+#, php-format
+msgid "Recipient: %s"
+msgstr ""
+
+#. translators: %s: email subject.
+#: includes/class-alerts.php:99
+#, php-format
+msgid "Subject: %s"
+msgstr ""
+
+#. translators: %s: plugin or theme that sent the email.
+#: includes/class-alerts.php:102
+#, php-format
+msgid "Source: %s"
+msgstr ""
+
+#. translators: 1: number of grouped alerts, 2: minutes.
+#: includes/class-alerts.php:111
+#, php-format
+msgid "In addition, %1$d alerts of the same type were grouped in the last %2$d minutes."
+msgstr ""
+
+#. translators: %s: URL of the log entry.
+#: includes/class-alerts.php:116
+#, php-format
+msgid "Details: %s"
+msgstr ""
+
+#: includes/class-alerts.php:141
+msgid "No alert channel is active: enable the email alert in Settings."
+msgstr ""
+
+#: includes/class-alerts.php:149
+msgid "Sample email"
+msgstr ""
+
+#: includes/class-alerts.php:155
+msgid "This is a test, nothing has failed."
+msgstr ""
+
+#: includes/class-dashboard.php:19
+msgid "Emails"
+msgstr ""
+
+#: includes/class-dashboard.php:35
+msgid "WordPress default sending (no SMTP)"
+msgstr ""
+
+#: includes/class-dashboard.php:38
+msgid "main"
+msgstr ""
+
+#: includes/class-dashboard.php:38
+msgid "backup"
+msgstr ""
+
+#: includes/class-dashboard.php:46
+msgid "not configured"
+msgstr ""
+
+#: includes/class-dashboard.php:47
+msgid "The Google account is not connected."
+msgstr ""
+
+#: includes/class-dashboard.php:47
+msgid "The SMTP server is missing."
+msgstr ""
+
+#. translators: %s: time since the failure, e.g. "5 mins ago".
+#: includes/class-dashboard.php:51
+#, php-format
+msgid "failed %s"
+msgstr ""
+
+#. translators: %s: time since the last success, e.g. "5 mins ago".
+#: includes/class-dashboard.php:56
+#, php-format
+msgid "OK %s"
+msgstr ""
+
+#. translators: 1: time since the last failure, 2: error message.
+#: includes/class-dashboard.php:59
+#, php-format
+msgid "Last failure %1$s: %2$s"
+msgstr ""
+
+#: includes/class-dashboard.php:60
+msgid "No failures recorded."
+msgstr ""
+
+#: includes/class-dashboard.php:63
+msgid "nothing sent yet"
+msgstr ""
+
+#: includes/class-dashboard.php:64
+msgid "Send a test email to check it."
+msgstr ""
+
+#. translators: %s: human-readable time difference, e.g. "5 mins".
+#: includes/class-dashboard.php:83
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-dashboard.php:100
+msgid "sent"
+msgid_plural "sent"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dashboard.php:106
+msgid "failed"
+msgid_plural "failed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dashboard.php:108
+msgid "success"
+msgstr ""
+
+#: includes/class-dashboard.php:110
+msgid "via backup"
+msgstr ""
+
+#: includes/class-dashboard.php:113
+msgid "Last 7 days"
+msgstr ""
+
+#. translators: %d: number of failed emails waiting for an automatic retry.
+#: includes/class-dashboard.php:119
+#, php-format
+msgid "%d failed email waiting for an automatic retry."
+msgid_plural "%d failed emails waiting for an automatic retry."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dashboard.php:122
+msgid "Most frequent error:"
+msgstr ""
+
+#: includes/class-dashboard.php:129
+msgid "Send me a test"
+msgstr ""
+
+#: includes/class-dashboard.php:132
+msgid "See failures"
+msgstr ""
+
+#: includes/class-dashboard.php:132
+msgid "See the log"
+msgstr ""
+
+#: includes/class-gmail.php:60
+msgid "Google did not return a refresh token. Revoke the app's access at https://myaccount.google.com/permissions and connect again."
+msgstr ""
+
+#: includes/class-gmail.php:98
+msgid "Gmail is not connected. Go to Settings → Info y Más Mailer and click \"Connect with Google\"."
+msgstr ""
+
+#: includes/class-gmail.php:112
+msgid "Access to Google has expired or was revoked. If the OAuth app is in \"Testing\" mode, the token expires after 7 days: switch it to \"In production\" (or \"Internal\" with Google Workspace) and connect again."
+msgstr ""
+
+#: includes/class-importer.php:599
+msgid "Unknown import source."
+msgstr ""
+
+#. translators: %s: name of an SMTP plugin.
+#: includes/class-importer.php:605
+#, php-format
+msgid "No %s settings were found on this site."
+msgstr ""
+
+#. translators: 1: name of an SMTP plugin, 2: name of its sending method.
+#: includes/class-importer.php:616
+#, php-format
+msgid "The %1$s method \"%2$s\" is not supported by this plugin: check the sending method."
+msgstr ""
+
+#. translators: %s: name of an SMTP plugin.
+#: includes/class-importer.php:620
+#, php-format
+msgid "Only the main connection of %s was imported, not its other or backup connections."
+msgstr ""
+
+#: includes/class-importer.php:645
+msgid "The SMTP password could not be read: enter it manually."
+msgstr ""
+
+#: includes/class-importer.php:643
+msgid "SMTP with OAuth2 is not supported."
+msgstr ""
+
+#: includes/class-importer.php:653
+msgid "Gmail: no OAuth client was found (a one-click connection cannot be imported). Create your own OAuth client in Google Cloud Console and click \"Connect with Google\"."
+msgstr ""
+
+#: includes/class-importer.php:662
+msgid "The Google client secret could not be read: enter it manually."
+msgstr ""
+
+#: includes/class-importer.php:667
+msgid "Gmail: the existing connection was imported. If the test fails, add this plugin's redirect URI in Google Cloud Console and click \"Connect with Google\"."
+msgstr ""
+
+#: includes/class-importer.php:673
+msgid "Gmail: add this plugin's redirect URI in Google Cloud Console and click \"Connect with Google\"."
+msgstr ""
+
+#. translators: %s: setting key.
+#: includes/class-importer.php:687
+#, php-format
+msgid "%s (encrypted)"
+msgstr ""
+
+#. translators: %s: connection (smtp or gmail).
+#: includes/class-mailer.php:89
+#, php-format
+msgid "Attempt with %s"
+msgstr ""
+
+#. translators: 1: connection, 2: error message.
+#: includes/class-mailer.php:108
+#, php-format
+msgid "%1$s failed: %2$s"
+msgstr ""
+
+#: includes/class-mailer.php:176
+msgid "SMTP is not configured (the server is missing)."
+msgstr ""
+
+#. translators: %s: Gmail message ID.
+#: includes/class-mailer.php:204
+#, php-format
+msgid "message accepted (id %s)"
+msgstr ""
+
+#. translators: %s: connection name.
+#: includes/class-mailer.php:209
+#, php-format
+msgid "Unknown sending method: %s"
+msgstr ""
+
+#: includes/class-mailer.php:456
+msgid "[hidden]"
+msgstr ""
+
+#: includes/class-reports.php:57
+msgid "Invalid dates (use YYYY-MM-DD)."
+msgstr ""
+
+#: includes/class-reports.php:62
+msgid "The start date is after the end date."
+msgstr ""
+
+#. translators: %s: setting keys.
+#: includes/class-settings.php:154
+#, php-format
+msgid "Keys not allowed: %s"
+msgstr ""
+
+#. translators: %s: connection (smtp or gmail).
+#: includes/class-tester.php:20
+#, php-format
+msgid "%s only"
+msgstr ""
+
+#. translators: %s: main connection.
+#: includes/class-tester.php:23
+#, php-format
+msgid "main (%s)"
+msgstr ""
+
+#. translators: %s: backup connection.
+#: includes/class-tester.php:26
+#, php-format
+msgid "backup (%s)"
+msgstr ""
+
+#. translators: 1: site name, 2: site URL.
+#: includes/class-tester.php:30
+#, php-format
+msgid "This is a test email sent from %1$s (%2$s)."
+msgstr ""
+
+#. translators: %s: tested connection.
+#: includes/class-tester.php:32
+#, php-format
+msgid "Tested connection: %s"
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-tester.php:34
+#, php-format
+msgid "Date: %s"
+msgstr ""
+
+#: includes/class-tester.php:35
+msgid "If you receive it, the configuration works."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-tester.php:52
+#, php-format
+msgid "Info y Más Mailer test · %s"
+msgstr ""
+
+#: iym-mailer.php:74
+msgid "Info y Más Mailer Pro is out of date and has been paused: update it to version 1.1.0 or later."
+msgstr ""

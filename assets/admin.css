@@ -1,0 +1,28 @@
+/* Info y Más Mailer: admin page and dashboard widget. */
+.iym-pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.iym-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:12px;line-height:18px;background:#f0f0f1;color:#3c434a;border:1px solid #dcdcde}
+.iym-pill i{width:8px;height:8px;border-radius:50%;background:#a7aaad;display:inline-block}
+.iym-pill.ok i{background:#00a32a}.iym-pill.failing i{background:#d63638}.iym-pill.failing{background:#fcf0f1;border-color:#f0b7b8}
+.iym-pill small{color:#646970}
+.iym-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:12px 0 20px}
+.iym-kpi{background:#fff;border:1px solid #dcdcde;border-radius:4px;padding:12px 14px}
+.iym-kpi .v{font-size:24px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
+.iym-kpi .l{color:#646970;font-size:12px;margin-top:2px}
+.iym-kpi .d{font-size:12px;margin-top:6px;color:#646970}
+.iym-kpi .d.good{color:#008a20}.iym-kpi .d.bad{color:#d63638}
+.iym-mini{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;margin:0 0 8px}
+.iym-mini b{font-size:20px;font-variant-numeric:tabular-nums}
+.iym-panel{background:#fff;border:1px solid #dcdcde;border-radius:4px;padding:14px 16px;margin-bottom:16px}
+.iym-panel h3{margin:0 0 12px;font-size:14px}
+.iym-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.iym-legend{display:flex;gap:14px;font-size:12px;color:#646970;margin:0 0 6px}
+.iym-legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.iym-chart svg{display:block;width:100%;height:auto}
+.iym-hbar{display:grid;grid-template-columns:minmax(90px,30%) 1fr auto;gap:8px;align-items:center;margin:6px 0;font-size:13px}
+.iym-hbar .bar{display:flex;height:14px;background:#f0f0f1;border-radius:2px;overflow:hidden}
+.iym-hbar .bar span{display:block;height:100%}
+.iym-hbar .n{font-variant-numeric:tabular-nums;color:#3c434a;white-space:nowrap}
+.iym-hbar .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.iym-errors li{margin:0 0 8px}.iym-errors small{color:#646970}
+.iym-period{display:flex;gap:4px;margin:16px 0 0}
+#iym_mailer_widget .iym-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
